@@ -2,6 +2,8 @@
 
 This is the only way to import files until a better way comes up, sorry.
 
+## PLEASE NOTE ONLY 4 KEY CHARTS ARE SUPPORTED.
+
 The zip file should be comprised of two folders.
 
 * One should be named "Charts". This is where your .sm/.ssc charts live.
