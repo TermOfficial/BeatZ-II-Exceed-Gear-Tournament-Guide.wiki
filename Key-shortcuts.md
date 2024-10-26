@@ -10,8 +10,6 @@ O - Toggles Omega Mode
 
 D - Toggles One Shot/Deathly mode
 
-S - Select a new song
-
-I - Reimport songs from ZIP file (This will clear all existing songs stored in memory!)
+I - [Reimport songs from ZIP file](https://github.com/TermOfficial/BeatZ-II-Exceed-Gear-Tournament-Guide/wiki/Importing-charts-and-chart-audio#zip-files) (This will clear all existing songs stored in memory!)
 
 6 - [Start a game](https://github.com/TermOfficial/BeatZ-II-Exceed-Gear-Tournament-Guide/wiki/Starting-a-Game#start-a-game-asap).
