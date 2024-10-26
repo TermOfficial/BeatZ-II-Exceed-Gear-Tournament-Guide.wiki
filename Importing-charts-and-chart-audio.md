@@ -9,7 +9,7 @@ The zip file should be comprised of two folders.
 * One should be named "Charts". This is where your .sm/.ssc charts live.
 * Another should be named "Audio". This is where your .mp3/.wav/.ogg files live.
 
-**DO NOT PUT .SM AND .SSC FILES OF THE SAME CHART!** It will cause it to be imported twice. If possible, use .sm.
+**DO NOT PUT .SM AND .SSC FILES OF THE SAME CHART!** It will cause it to be imported twice. If possible, use .ssc.
 
 The chart files can be named anything, however the audio file names must EXACTLY match the Song Title stored in the chart.
 
