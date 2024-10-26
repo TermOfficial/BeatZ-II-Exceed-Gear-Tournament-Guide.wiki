@@ -14,4 +14,4 @@ S - Select a new song
 
 I - Reimport songs from ZIP file (This will clear all existing songs stored in memory!)
 
-6 - Start a game.
+6 - [Start a game](https://github.com/TermOfficial/BeatZ-II-Exceed-Gear-Tournament-Guide/wiki/Starting-a-Game#start-a-game-asap).
