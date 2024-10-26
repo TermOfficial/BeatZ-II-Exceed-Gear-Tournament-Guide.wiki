@@ -13,3 +13,5 @@ D - Toggles One Shot/Deathly mode
 S - Select a new song
 
 I - Reimport songs from ZIP file (This will clear all existing songs stored in memory!)
+
+6 - Start a game.
