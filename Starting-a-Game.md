@@ -12,9 +12,7 @@ Then, choose the chart difficulty. It's ordered in the following format:
 * Hard
 * Expert
 
-**DO NOT CHOOSE BLANK DIFFICULTIES.**
-
-You will break the game clients. Thanks.
+The server shouldn't let you choose a difficulty with no numbers in it but please don't try to anyway, you'll break the game clients. Thanks.
 
 The server will then prepare chart & audio distribution and display the "UP NEXT" animation on clients.
 
